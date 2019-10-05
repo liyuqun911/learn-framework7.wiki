@@ -21,3 +21,5 @@ i Next steps:
 
 Love Framework7? Support project by donating or pledging on patreon:
 https://patreon.com/vladimirkharlampidi
+
+![](https://github.com/liyuqun911/learn-framework7/blob/master/create-ui.jpg)
